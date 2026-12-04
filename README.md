@@ -2,6 +2,19 @@
 [![Join the #design siti scuole channel](https://img.shields.io/badge/Slack%20channel-%23design_siti_comuni-blue.svg)](https://developersitalia.slack.com/messages/design-siti-comuni/)
 
 ## **Un sito per i Comuni italiani**
+
+
+> ⚠️ 
+> **Questo repository è archiviato e non è più mantenuto.**
+> 
+> Il codice resta consultabile e riutilizzabile secondo la licenza, ma non riceverà
+> aggiornamenti, correzioni di sicurezza né risposte a issue e pull request.
+
+## Perché è stato archiviato
+
+- È compatibile solo con Drupal 9, che non riceve più aggiornamenti di sicurezza, e non è installabile su Drupal 10 o 11.
+- Non è allineato alla versione attuale del Modello Comuni.
+
 ### I primi passi con il tema Dupal (v1.8.1)
 
 **Design Comuni Italia** è il tema Drupal che permette di aderire al [modello di sito istituzionale dei Comuni](https://designers.italia.it/modello/comuni/), progettato dal Dipartimento per la trasformazione digitale.
